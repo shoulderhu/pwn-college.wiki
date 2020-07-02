@@ -7,3 +7,6 @@ pwn.college
 * [level 3](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level3)
 * [level 4](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level4)
 * [level 5](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level5)
+* [level 6](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level6)
+* [level 7](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level7)
+* [level 8](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level8)
