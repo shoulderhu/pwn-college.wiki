@@ -65,3 +65,6 @@ python3 babyshell.py | /babyshell_level4_testing2
 # pwn_college{e3fbf99bcb53408325904819b0cf9dbca63bca75}
 ```
 </details>
+
+## Reference
+* https://null-byte.wonderhowto.com/how-to/writing-64-bit-shellcode-part-2-removing-null-bytes-0161591/
