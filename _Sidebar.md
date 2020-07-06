@@ -17,3 +17,7 @@ pwn.college
 * [level 1](babypwn-level1)
 * [level 2](babypwn-level2)
 * [level 3](babypwn-level3)
+* [level 4](babypwn-level4)
+* [level 5](babypwn-level5)
+* [level 6](babypwn-level6)
+* [level 7](babypwn-level7)
