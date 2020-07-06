@@ -4,7 +4,7 @@ pwn.college
 ### [babysuid](https://github.com/shoulderhu/pwn-college/wiki/babysuid)
 
 ### babyshell
-* [level 1](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level1)
+* [level 1](babyshell-level1)
 * [level 2](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level2)
 * [level 3](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level3)
 * [level 4](https://github.com/shoulderhu/pwn-college/wiki/babyshell-level4)
