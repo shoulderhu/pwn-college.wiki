@@ -30,6 +30,14 @@ ctf@babysuid_yasm:~$ /babysuid_yasm -e /flag | tail -1
 ```
 </details>
 <details>
+  <summary><b>diffstat</b></summary>
+
+```bash
+ctf@babysuid_diffstat:~$ /babysuid_diffstat -d /flag | grep -o pwn_college{.*}
+# pwn_college{6eaa919856d9a09c70d13988a8bf77a3ef57f609}
+```
+</details>
+<details>
   <summary><b>git-shell</b></summary>
 
 * https://git-scm.com/docs/git-shell
