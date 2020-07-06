@@ -1,4 +1,19 @@
 <details>
+  <summary><b>catdoc</b></summary>
+
+* https://github.com/petewarden/catdoc/tree/master/charsets
+```bash
+ctf@babysuid_catdoc:~$ vim .catdocrc 
+# charset_path=/home/ctf
+# map_path=/home/ctf
+ctf@babysuid_catdoc:~$ vim cp1251.txt
+ctf@babysuid_catdoc:~$ vim ascii.specchars
+ctf@babysuid_catdoc:~$ vim ascii.replchars
+ctf@babysuid_catdoc:~$ /babysuid_catdoc /flag
+# pwn_college{90a683c756f45bbfbc74a0595fc3b41266ad644f}
+```
+</details>
+<details>
   <summary><b>yasm</b></summary>
 
 ```bash
