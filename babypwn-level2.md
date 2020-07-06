@@ -26,7 +26,7 @@ p.sendline(payload)
 p.interactive()
 ```
 ```bash
-ctf@babypwn_level2_teaching1:~$ python3 babypwn2.py
+ctf@babypwn_level2_teaching1:~$ python3 babypwn.py
 # pwn_college{65184e3b7458a040268e1cb408cb13b920f19c09}
 ```
 </details>
