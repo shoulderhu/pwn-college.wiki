@@ -59,6 +59,15 @@ ctf@babysuid_git-shell:~$ /babysuid_git-shell
 ```
 </details>
 <details>
+  <summary><b>mscompress</b></summary>
+
+```bash
+ctf@babysuid_mscompress:~$ /babysuid_mscompress /flag
+ctf@babysuid_mscompress:~$ strings /flag_
+# pwn_college{2b5ccbcf7ed0d3a0293afd84d66cb97177e10f04}
+```
+</details>
+<details>
   <summary><b>nasm</b></summary>
 
 ```bash
