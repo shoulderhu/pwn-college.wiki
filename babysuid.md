@@ -38,6 +38,15 @@ ctf@babysuid_diffstat:~$ /babysuid_diffstat -d /flag | grep -o pwn_college{.*}
 ```
 </details>
 <details>
+  <summary><b>gdb</b></summary>
+
+```bash
+ctf@babysuid_gdb:~$ /babysuid_gdb -q
+# gef➤  source -v /flag
+# pwn_college{f6c5185a365190e5d7130ce020705f82c9b33ac4}
+```
+</details>
+<details>
   <summary><b>git-shell</b></summary>
 
 * https://git-scm.com/docs/git-shell
