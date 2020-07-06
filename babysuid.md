@@ -24,6 +24,7 @@ ctf@babysuid_yasm:~$ /babysuid_yasm -e /flag | tail -1
 <details>
   <summary><b>git-shell</b></summary>
 
+* https://git-scm.com/docs/git-shell
 ```bash
 ctf@babysuid_git-shell:~$ mkdir git-shell-commands
 ctf@babysuid_git-shell:~$ cp /bin/cat git-shell-commands/
