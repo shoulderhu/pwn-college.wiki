@@ -55,6 +55,15 @@ ctf@babysuid_gdb:~$ /babysuid_gdb -q
 ```
 </details>
 <details>
+  <summary><b>gencat</b></summary>
+
+```bash
+ctf@babysuid_gencat:~$ /babysuid_gencat --new -H header output-file /flag
+ctf@babysuid_gencat:~$ cat header | grep -o pwn_college{.*}
+# pwn_college{3da8baa79a2fd06ea151085618350d5b168d2462}
+```
+</details>
+<details>
   <summary><b>git-shell</b></summary>
 
 * https://git-scm.com/docs/git-shell
